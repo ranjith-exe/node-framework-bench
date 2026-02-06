@@ -25,7 +25,7 @@ Automated benchmarking suite to test and compare the performance of popular Node
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/nodejs-http-framework-benchmark.git
+git clone https://github.com/ranjith-exe/nodejs-http-framework-benchmark.git
 cd nodejs-http-framework-benchmark
 
 # Install dependencies
