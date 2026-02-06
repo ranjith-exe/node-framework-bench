@@ -1,0 +1,36 @@
+{
+  "name": "node-framework-bench",
+  "version": "1.0.0",
+  "description": "Node.js HTTP Framework Benchmarking",
+  "main": "index.js",
+  "scripts": {
+    "http": "node --watch http.js",
+    "http:cluster": "node http-cluster.js",
+    "express": "node --watch express.js",
+    "express:cluster": "node express-cluster.js",
+    "fastify": "node --watch fastify.js",
+    "fastify:cluster": "node fastify-cluster.js",
+    "koa": "node --watch koa.js",
+    "koa:cluster": "node koa-cluster.js",
+    "hapi": "node --watch hapi.js",
+    "hapi:cluster": "node hapi-cluster.js",
+    "polka": "node --watch polka.js",
+    "polka:cluster": "node polka-cluster.js",
+    "bench": "autocannon -c 100 -d 10 http://localhost:8080/sample",
+    "bench:warm": "autocannon -c 100 -d 5 -W [-c 1 -d 2] http://localhost:8080/sample",
+    "bench:heavy": "autocannon -c 500 -d 30 http://localhost:8080/sample",
+    "bench:max": "autocannon -c 500 -d 30 -w 6 http://localhost:8080/sample",
+    "bench:all": "node run-all-bench.js"
+  },
+  "keywords": ["benchmark", "fastify", "express", "koa", "hapi", "polka", "http"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@hapi/hapi": "^21.3.12",
+    "autocannon": "^8.0.0",
+    "express": "^4.21.2",
+    "fastify": "^5.2.1",
+    "koa": "^2.15.3",
+    "polka": "^0.5.2"
+  }
+}

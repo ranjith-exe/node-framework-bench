@@ -1,0 +1,5 @@
+node_modules/
+all-bench.txt
+*.log
+.DS_Store
+Thumbs.db
